@@ -1,5 +1,7 @@
 # Backend Fieldguide
 
+[![Star backend-fieldguide on GitHub](https://img.shields.io/github/stars/harshitgupta31415/backend-fieldguide?style=flat&label=Star%20on%20GitHub&color=ef4b37)](https://github.com/harshitgupta31415/backend-fieldguide)
+
 An interactive ecommerce backend course by [harshitgupta31415](https://github.com/harshitgupta31415).
 
 Understand what happens behind the storefront, connect the services, investigate failures, and guide AI with precise instructions. **28 parts · 108 lessons · 16 practical missions · 3 games · 3 labs.**
